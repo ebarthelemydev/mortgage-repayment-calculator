@@ -1,0 +1,30 @@
+.part-bottom {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+}
+
+body {
+	margin: 0px;
+}
+
+main {
+	display: flex;
+	background-color: #e4f4fd;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	gap: 50px;
+}
+
+.mortgage-result {
+	background-color: #133041;
+	color: white;
+}
+
+section.mortgage {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	background-color: white;
+	width: 75%;
+}
